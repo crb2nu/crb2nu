@@ -6,13 +6,13 @@ Most of my work lives at the intersection of Kubernetes, AI/ML operations, and p
 
 ## What I'm building
 
+**[fi-fhir](https://github.com/crb2nu/fi-fhir)** - Healthcare integration platform that transforms legacy formats (HL7v2, CSV, EDI X12) into semantic FHIR events. Includes a mapping studio UI for building transformations without writing code.
+
 **[FlexInfer](https://github.com/flexinfer/flexinfer)** - Kubernetes-native GPU scheduling and AI model serving. Automatic hardware detection, intelligent workload orchestration, dynamic LoRA adapters, and multi-backend support (Ollama, vLLM, llama.cpp, and more). Built in Go.
 
 **[MentatLab](https://github.com/flexinfer/mentatlab)** - Mission control for composable AI agents. Visual DAG canvas for designing workflows, Kubernetes-native execution, and a simple stdin/stdout protocol so agents can be written in any language.
 
 **[Loom](https://github.com/crb2nu/loom-zed)** - An MCP (Model Context Protocol) ecosystem spanning a Go daemon, VS Code extension, and Zed plugin. Manages MCP server lifecycles, syncs configuration across Claude, Codex, Gemini, Kilocode, and other AI coding tools, and provides persistent agent memory across sessions.
-
-**[fi-fhir](https://github.com/crb2nu/fi-fhir)** - Healthcare integration platform that transforms legacy formats (HL7v2, CSV, EDI X12) into semantic FHIR events. Includes a mapping studio UI for building transformations without writing code.
 
 ## Day to day
 
@@ -33,4 +33,4 @@ I contribute to [OpenHands](https://github.com/OpenHands/OpenHands) (WebSocket/H
 
 ## Get in touch
 
-I work at **Provisions Group** and I'm always interested in conversations about AI infrastructure, healthcare interop, or homelab builds.
+I'm always interested in conversations about AI infrastructure, healthcare interop, or homelab builds.
