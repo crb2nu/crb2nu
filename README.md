@@ -8,6 +8,8 @@ Most of my work lives at the intersection of Kubernetes, AI/ML operations, and p
 
 **[fi-fhir](https://github.com/crb2nu/fi-fhir)** - Healthcare integration platform that transforms legacy formats (HL7v2, CSV, EDI X12) into semantic FHIR events. Includes a mapping studio UI for building transformations without writing code.
 
+**[edilint](https://github.com/crb2nu/edilint)** - A pre-send linter for EDI and healthcare flat files. Single static binary with CI-friendly exit codes: X12 envelope integrity, lookalike-character detection, declared-vs-actual count verification. Zero dependencies.
+
 **[FlexInfer](https://github.com/flexinfer/flexinfer)** - Kubernetes-native GPU scheduling and AI model serving. Automatic hardware detection, intelligent workload orchestration, dynamic LoRA adapters, and multi-backend support (Ollama, vLLM, llama.cpp, and more). Built in Go.
 
 **[MentatLab](https://github.com/flexinfer/mentatlab)** - Mission control for composable AI agents. Visual DAG canvas for designing workflows, Kubernetes-native execution, and a simple stdin/stdout protocol so agents can be written in any language.
