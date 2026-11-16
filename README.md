@@ -14,7 +14,7 @@ Most of my work lives at the intersection of Kubernetes, AI/ML operations, and p
 
 **[MentatLab](https://github.com/flexinfer/mentatlab)** - Mission control for composable AI agents. Visual DAG canvas for designing workflows, Kubernetes-native execution, and a simple stdin/stdout protocol so agents can be written in any language.
 
-**[Loom](https://github.com/crb2nu/loom-zed)** - An MCP (Model Context Protocol) ecosystem spanning a Go daemon, VS Code extension, and Zed plugin. Manages MCP server lifecycles, syncs configuration across Claude, Codex, Gemini, Kilocode, and other AI coding tools, and provides persistent agent memory across sessions.
+**[Loom](https://github.com/crb2nu/loom-core)** - An MCP (Model Context Protocol) ecosystem spanning a Go daemon, VS Code extension, and Zed plugin. Manages MCP server lifecycles, syncs configuration across Claude, Codex, Gemini, Kilocode, and other AI coding tools, and provides persistent agent memory across sessions.
 
 ## Day to day
 
@@ -31,7 +31,7 @@ MCP · FHIR · HL7v2
 
 ## Open source
 
-I contribute to [OpenHands](https://github.com/OpenHands/OpenHands) (WebSocket/HTTP proxy for K8s deployments) and maintain a collection of shared libraries across Go, Python, TypeScript, and Rust - from MCP SDKs and circuit breakers to semantic code indexing and browser automation.
+I maintain a collection of shared libraries across Go, Python, TypeScript, and Rust - from MCP SDKs and circuit breakers to semantic code indexing and browser automation.
 
 ## Get in touch
 
